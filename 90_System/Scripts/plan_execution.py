@@ -65,17 +65,27 @@ def plan(root,period,effort,day,minutes=None,days=None,focus=None):
         # Goal priority is a user-set score: higher first; TBD or blank after every score; ties keep backlog order.
         try:return -float(gmap[task['goal_id']].get('priority',''))
         except ValueError:return float('inf')
-    for task in sorted(tasks,key=priority_key):
-        if task['status'] not in ('Planned','Active'):continue
-        g=gmap[task['goal_id']]
-        if g['status']!='Approved' or (focus_ids and not focus_ids.intersection(g['north_star_ids'].split(';'))):continue
-        variant=task['variants'][profile['variant']]
-        allowed=completed if period=='daily' else completed|selected_ids
-        if not set(task['depends_on'])<=allowed:
-            skipped.append(task['task_id']+'：等待前置成果');continue
-        if len(selected)>=profile['max_tasks_per_day']*active_days or used+variant['minutes']>budget:
-            skipped.append(task['task_id']+'：超出本次容量');continue
-        selected.append((task,variant));selected_ids.add(task['task_id']);used+=variant['minutes']
+    # A prerequisite may belong to a lower-priority goal than the task that needs it.
+    # Retry tasks waiting on a prerequisite after each pass, so a weekly or monthly plan
+    # can schedule both in the same period (prerequisite first).
+    pending=[t for t in sorted(tasks,key=priority_key) if t['status'] in ('Planned','Active')]
+    reasons={}
+    progress=True
+    while progress:
+        progress=False;waiting=[]
+        for task in pending:
+            g=gmap[task['goal_id']]
+            if g['status']!='Approved' or (focus_ids and not focus_ids.intersection(g['north_star_ids'].split(';'))):continue
+            variant=task['variants'][profile['variant']]
+            allowed=completed if period=='daily' else completed|selected_ids
+            if not set(task['depends_on'])<=allowed:
+                reasons[task['task_id']]='等待前置成果';waiting.append(task);continue
+            if len(selected)>=profile['max_tasks_per_day']*active_days or used+variant['minutes']>budget:
+                reasons[task['task_id']]='超出本次容量';continue
+            reasons.pop(task['task_id'],None)
+            selected.append((task,variant));selected_ids.add(task['task_id']);used+=variant['minutes'];progress=True
+        pending=waiting
+    skipped=[tid+'：'+why for tid,why in reasons.items()]
     lines=[f'# {period.title()} Plan', '',f'- 日期：{day.isoformat()}',f'- 期間：{start} 至 {end}（只安排今日起的剩餘容量）',f'- effort：{effort}',f'- 可用天數：{active_days}'+('（建議值，可修改）' if days is None and period!='daily' else ''),f'- 總時間上限：{budget}分鐘'+('（建議值，未視為你的時間承諾）' if minutes is None else '（本次指定）'),f'- 已安排：{used}分鐘；保留未安排：{budget-used}分鐘',f'- focus：{", ".join(focus or []) or "未指定；依目標priority排序（分數高者優先，未設定排最後），同分依待辦順序"}', '- 計畫狀態：Draft；不更動任務完成狀態與實績。', '', '## 本期安排','', '| Task | 內容 | 分鐘 | 完成條件 | 前置 |','|---|---|---|---|---|']
     for task,v in selected:
         lines.append('| '+' | '.join(tracker.cell(str(x)) for x in [task['task_id'],v['action'],v['minutes'],'；'.join(as_list(v['done'])),'、'.join(task['depends_on']) or '無'])+' |')

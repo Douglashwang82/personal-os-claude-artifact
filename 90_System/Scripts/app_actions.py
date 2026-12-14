@@ -104,9 +104,11 @@ def next_id(path, prefix, day):
 
 def append_row(path, row):
     data = path.read_bytes()
+    # Keep the file's own line ending (CRLF unless the file is plain LF), like edit_rows.
+    nl = '\n' if b'\n' in data and b'\r\n' not in data else '\r\n'
     buf = io.StringIO()
-    csv.writer(buf, lineterminator='\r\n').writerow(row)
-    sep = b'' if data.endswith(b'\n') or not data else b'\r\n'
+    csv.writer(buf, lineterminator=nl).writerow(row)
+    sep = b'' if data.endswith(b'\n') or not data else nl.encode()
     path.write_bytes(data + sep + buf.getvalue().encode('utf-8'))
 
 
@@ -775,6 +777,11 @@ def main():
             result = resume_update(req)
         elif action == 'resume_export':
             result = resume_export(req)
+        elif action == 'save_checklist':
+            # The app writes 05_Execution/Checklist_Progress.json itself (fast ticks), then calls this
+            # a few seconds later so the ticks get validated and committed like every other change.
+            json.loads((ROOT/'05_Execution/Checklist_Progress.json').read_text(encoding='utf-8-sig'))
+            result = {}
         elif action == 'refresh':
             result = {}
         else:
