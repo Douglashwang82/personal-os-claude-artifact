@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "effort_names_status": "Approved",
+  "capacity_defaults_status": "Proposed",
+  "suggested_active_days": {
+    "weekly": 5,
+    "monthly": 20
+  },
+  "efforts": {
+    "low": {
+      "suggested_minutes_per_day": 30,
+      "max_tasks_per_day": 1,
+      "variant": "low"
+    },
+    "medium": {
+      "suggested_minutes_per_day": 60,
+      "max_tasks_per_day": 2,
+      "variant": "medium"
+    },
+    "high": {
+      "suggested_minutes_per_day": 120,
+      "max_tasks_per_day": 3,
+      "variant": "high"
+    },
+    "mad max": {
+      "suggested_minutes_per_day": 180,
+      "max_tasks_per_day": 4,
+      "variant": "mad max"
+    }
+  }
+}

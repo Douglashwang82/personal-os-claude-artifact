@@ -1,0 +1,249 @@
+[
+  {
+    "task_id": "TSK-001",
+    "title": "英文程度小診斷",
+    "goal_id": "G-2027-001",
+    "area_id": "AR-001",
+    "status": "Planned",
+    "planning_status": "Proposed",
+    "depends_on": [],
+    "deliverable": "06_Knowledge/English_Baseline.md",
+    "evidence": "",
+    "variants": {
+      "low": {
+        "minutes": 15,
+        "action": "英文程度小診斷",
+        "steps": [
+          "錄一段 2 分鐘自我介紹",
+          "聽回放，寫下 3 個卡住或想不到的字"
+        ],
+        "done": [
+          "有錄音檔",
+          "列出 3 個弱點"
+        ]
+      },
+      "medium": {
+        "minutes": 30,
+        "action": "英文程度小診斷",
+        "steps": [
+          "錄一段 2 分鐘自我介紹",
+          "讀一篇 300 字工作文章並計時",
+          "聽回放與重讀，寫下弱點"
+        ],
+        "done": [
+          "有錄音與閱讀時間",
+          "列出聽說讀各 1 個弱點"
+        ]
+      },
+      "high": {
+        "minutes": 45,
+        "action": "英文程度小診斷",
+        "steps": [
+          "錄 2 分鐘自我介紹與 2 分鐘回答追問",
+          "讀一篇 300 字工作文章並計時、答 3 題理解題",
+          "寫 5 句工作 Email",
+          "整理弱點與優先順序"
+        ],
+        "done": [
+          "四項技能各有一筆證據",
+          "弱點依優先排序"
+        ]
+      },
+      "mad max": {
+        "minutes": 60,
+        "action": "英文程度小診斷",
+        "steps": [
+          "完成 high 的全部步驟",
+          "請 agent 依證據給 L1–L5 初評",
+          "訂出第一個月的練習重點"
+        ],
+        "done": [
+          "有初評與證據",
+          "第一個月練習重點寫入 English_Baseline.md"
+        ]
+      }
+    }
+  },
+  {
+    "task_id": "TSK-002",
+    "title": "建立跑步基準",
+    "goal_id": "G-2027-002",
+    "area_id": "AR-002",
+    "status": "Planned",
+    "planning_status": "Proposed",
+    "depends_on": [],
+    "deliverable": "06_Knowledge/Running_Baseline.md",
+    "evidence": "",
+    "variants": {
+      "low": {
+        "minutes": 20,
+        "action": "建立跑步基準",
+        "steps": [
+          "輕鬆跑或快走 15 分鐘",
+          "記下距離與身體感受"
+        ],
+        "done": [
+          "有距離紀錄"
+        ]
+      },
+      "medium": {
+        "minutes": 35,
+        "action": "建立跑步基準",
+        "steps": [
+          "輕鬆跑 30 分鐘，不追速度",
+          "記下距離、配速與心率（如有）"
+        ],
+        "done": [
+          "有距離與配速紀錄",
+          "記下任何不適"
+        ]
+      },
+      "high": {
+        "minutes": 50,
+        "action": "建立跑步基準",
+        "steps": [
+          "輕鬆跑 30 分鐘",
+          "記錄距離、配速、心率",
+          "寫下過去一個月的運動頻率"
+        ],
+        "done": [
+          "基準紀錄完成",
+          "運動頻率寫入 Running_Baseline.md"
+        ]
+      },
+      "mad max": {
+        "minutes": 60,
+        "action": "建立跑步基準",
+        "steps": [
+          "完成 high 的全部步驟",
+          "請 agent 依基準提出 4 週漸進計畫（不突然加量）"
+        ],
+        "done": [
+          "基準紀錄完成",
+          "4 週計畫草稿，標示為待確認"
+        ]
+      }
+    }
+  },
+  {
+    "task_id": "TSK-003",
+    "title": "寫下產品構想與驗證問題",
+    "goal_id": "G-2027-003",
+    "area_id": "AR-003",
+    "status": "Planned",
+    "planning_status": "Proposed",
+    "depends_on": [],
+    "deliverable": "04_Projects/Product_Idea.md",
+    "evidence": "",
+    "variants": {
+      "low": {
+        "minutes": 15,
+        "action": "寫下產品構想",
+        "steps": [
+          "用一句話寫「誰願意用它解決什麼問題」"
+        ],
+        "done": [
+          "有一句可被驗證的假設"
+        ]
+      },
+      "medium": {
+        "minutes": 30,
+        "action": "寫下產品構想與驗證問題",
+        "steps": [
+          "寫一句假設",
+          "寫 3 個問潛在使用者的問題（問過去行為，不問會不會用）"
+        ],
+        "done": [
+          "一句假設",
+          "3 個驗證問題"
+        ]
+      },
+      "high": {
+        "minutes": 45,
+        "action": "寫下產品構想與驗證問題",
+        "steps": [
+          "寫假設與「怎樣算假設錯了」",
+          "寫 3 個驗證問題",
+          "列出 5 位可以訪談的人與管道"
+        ],
+        "done": [
+          "假設附否定條件",
+          "5 位訪談對象"
+        ]
+      },
+      "mad max": {
+        "minutes": 60,
+        "action": "寫下產品構想與驗證問題",
+        "steps": [
+          "完成 high 的全部步驟",
+          "畫出核心使用流程草圖",
+          "定義最小可上線版本的範圍"
+        ],
+        "done": [
+          "流程草圖",
+          "最小版本範圍清單"
+        ]
+      }
+    }
+  },
+  {
+    "task_id": "TSK-004",
+    "title": "訪談 3 位潛在使用者",
+    "goal_id": "G-2027-003",
+    "area_id": "AR-003",
+    "status": "Planned",
+    "planning_status": "Proposed",
+    "depends_on": [
+      "TSK-003"
+    ],
+    "deliverable": "04_Projects/Interviews.md",
+    "evidence": "",
+    "variants": {
+      "low": {
+        "minutes": 20,
+        "action": "約一位潛在使用者訪談",
+        "steps": [
+          "從名單挑 1 人，發出邀約"
+        ],
+        "done": [
+          "邀約已送出"
+        ]
+      },
+      "medium": {
+        "minutes": 40,
+        "action": "訪談 1 位潛在使用者",
+        "steps": [
+          "完成 1 場 20 分鐘訪談",
+          "記錄原話與行為"
+        ],
+        "done": [
+          "1 份訪談紀錄"
+        ]
+      },
+      "high": {
+        "minutes": 60,
+        "action": "訪談 2 位潛在使用者",
+        "steps": [
+          "完成 2 場訪談",
+          "整理共同痛點"
+        ],
+        "done": [
+          "2 份訪談紀錄",
+          "共同痛點清單"
+        ]
+      },
+      "mad max": {
+        "minutes": 90,
+        "action": "訪談 3 位潛在使用者",
+        "steps": [
+          "完成 3 場訪談",
+          "整理痛點並判斷假設是否成立"
+        ],
+        "done": [
+          "3 份訪談紀錄",
+          "假設成立與否的結論"
+        ]
+      }
+    }
+  }
+]

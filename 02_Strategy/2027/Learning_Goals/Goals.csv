@@ -1,0 +1,4 @@
+goal_id,title,north_star_ids,area_ids,domain,status,acceptance_criteria,candidate_deadline,deadline,priority,source_url
+G-2027-001,能用英文完成 30 分鐘工作會議,NS-01,AR-001,English,Approved,不看逐字稿完成至少 4 場英文會議，並保留錄音或會議紀錄作證據,2027-12-31,2027-12-31,4,
+G-2027-002,完成一場半程馬拉松,NS-02,AR-002,Physical_Performance,Approved,以官方計時完成 21.1 km 賽事；訓練期間無需停跑超過 2 週的傷病,2027-10-31,2027-10-31,3,
+G-2027-003,上線一個有 10 位真實使用者的小產品,NS-03,AR-003,Side_Project,Proposed,公開部署；至少 10 位非親友使用者完成核心流程,2027-12-31,,,

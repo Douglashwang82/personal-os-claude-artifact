@@ -1,0 +1,23 @@
+[
+  {
+    "domain": "English",
+    "area_id": "AR-001",
+    "goal_id": "G-2027-001",
+    "north_star_id": "NS-01",
+    "path": "03_Areas/03_Language_Culture/English/03_Tracker/Dashboard.md"
+  },
+  {
+    "domain": "Physical_Performance",
+    "area_id": "AR-002",
+    "goal_id": "G-2027-002",
+    "north_star_id": "NS-02",
+    "path": "03_Areas/06_Lifestyle_Development/Physical_Performance/03_Tracker/Dashboard.md"
+  },
+  {
+    "domain": "Side_Project",
+    "area_id": "AR-003",
+    "goal_id": "G-2027-003",
+    "north_star_id": "NS-03",
+    "path": "03_Areas/02_Technology_Engineering/Side_Project/03_Tracker/Dashboard.md"
+  }
+]

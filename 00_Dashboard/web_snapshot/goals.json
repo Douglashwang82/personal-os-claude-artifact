@@ -1,0 +1,50 @@
+[
+ {
+  "goal_id": "G-2027-001",
+  "title": "能用英文完成 30 分鐘工作會議",
+  "north_star_id": "NS-01",
+  "area_id": "AR-001",
+  "domain": "English",
+  "category": "03_Language_Culture",
+  "status": "Approved",
+  "deadline": "2027-12-31",
+  "acceptance_criteria": "不看逐字稿完成至少 4 場英文會議，並保留錄音或會議紀錄作證據",
+  "priority": 4.0,
+  "metrics_approved": 1,
+  "metrics_proposed": 1,
+  "tasks_open": 1,
+  "activity_minutes": null
+ },
+ {
+  "goal_id": "G-2027-002",
+  "title": "完成一場半程馬拉松",
+  "north_star_id": "NS-02",
+  "area_id": "AR-002",
+  "domain": "Physical_Performance",
+  "category": "06_Lifestyle_Development",
+  "status": "Approved",
+  "deadline": "2027-10-31",
+  "acceptance_criteria": "以官方計時完成 21.1 km 賽事；訓練期間無需停跑超過 2 週的傷病",
+  "priority": 3.0,
+  "metrics_approved": 1,
+  "metrics_proposed": 1,
+  "tasks_open": 1,
+  "activity_minutes": null
+ },
+ {
+  "goal_id": "G-2027-003",
+  "title": "上線一個有 10 位真實使用者的小產品",
+  "north_star_id": "NS-03",
+  "area_id": "AR-003",
+  "domain": "Side_Project",
+  "category": "02_Technology_Engineering",
+  "status": "Proposed",
+  "deadline": null,
+  "acceptance_criteria": "公開部署；至少 10 位非親友使用者完成核心流程",
+  "priority": null,
+  "metrics_approved": 0,
+  "metrics_proposed": 1,
+  "tasks_open": 2,
+  "activity_minutes": null
+ }
+]

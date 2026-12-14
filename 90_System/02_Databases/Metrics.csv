@@ -1,0 +1,6 @@
+metric_id,goal_id,name,dimension,indicator,metric_type,unit,baseline,candidate_target,target,status,aggregation,frequency,period_start,period_end,measurement_method,source_url
+KPI-001-01,G-2027-001,英文會議場次,Output,Lagging,Cumulative,meetings,,,4,Approved,SUM,Daily,2027-01-01,2027-12-31,每場不看逐字稿完成的英文會議記 1；附錄音或會議紀錄,
+KPI-001-02,G-2027-001,英文口說自評,Outcome,Lagging,Competency,level,,4,,Proposed,LATEST,Monthly,2027-01-01,2027-12-31,每月錄一段 3 分鐘口說，依能力量尺 L1–L5 評估,
+KPI-002-01,G-2027-002,單次最長跑距,Outcome,Lagging,Higher,km,,,21.1,Approved,LATEST,Monthly,2027-01-01,2027-10-31,以手錶或 App 紀錄的單次連續跑步距離,
+KPI-002-02,G-2027-002,每週跑步次數,Input,Leading,Cumulative,runs,,,120,Proposed,SUM,Daily,2027-01-01,2027-10-31,每次完成的跑步記 1,
+KPI-003-01,G-2027-003,真實使用者數,Outcome,Lagging,Higher,users,,10,,Proposed,LATEST,Monthly,2027-01-01,2027-12-31,完成核心流程的非親友使用者數；依產品後台資料,

@@ -1,0 +1,16 @@
+[
+ {
+  "as_of": "2026-12-14",
+  "north_stars": 3,
+  "goals": 3,
+  "goals_approved": 2,
+  "goals_completed": 0,
+  "metrics": 5,
+  "metrics_approved": 2,
+  "metrics_with_actual": 0,
+  "activities": 0,
+  "hours": null,
+  "tasks_open": 4,
+  "tasks_done": 0
+ }
+]

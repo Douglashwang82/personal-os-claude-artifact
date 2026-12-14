@@ -1,0 +1,46 @@
+[
+ {
+  "task_id": "TSK-001",
+  "title": "英文程度小診斷",
+  "goal_id": "G-2027-001",
+  "area_id": "AR-001",
+  "domain": "English",
+  "status": "Planned",
+  "depends_on": "",
+  "deliverable": "06_Knowledge/English_Baseline.md",
+  "has_evidence": false
+ },
+ {
+  "task_id": "TSK-002",
+  "title": "建立跑步基準",
+  "goal_id": "G-2027-002",
+  "area_id": "AR-002",
+  "domain": "Physical_Performance",
+  "status": "Planned",
+  "depends_on": "",
+  "deliverable": "06_Knowledge/Running_Baseline.md",
+  "has_evidence": false
+ },
+ {
+  "task_id": "TSK-003",
+  "title": "寫下產品構想與驗證問題",
+  "goal_id": "G-2027-003",
+  "area_id": "AR-003",
+  "domain": "Side_Project",
+  "status": "Planned",
+  "depends_on": "",
+  "deliverable": "04_Projects/Product_Idea.md",
+  "has_evidence": false
+ },
+ {
+  "task_id": "TSK-004",
+  "title": "訪談 3 位潛在使用者",
+  "goal_id": "G-2027-003",
+  "area_id": "AR-003",
+  "domain": "Side_Project",
+  "status": "Planned",
+  "depends_on": "TSK-003",
+  "deliverable": "04_Projects/Interviews.md",
+  "has_evidence": false
+ }
+]

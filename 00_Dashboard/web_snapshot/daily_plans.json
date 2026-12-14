@@ -1,0 +1,127 @@
+[
+ {
+  "key": "low|TSK-001",
+  "effort": "low",
+  "order": 1,
+  "task_id": "TSK-001",
+  "title": "英文程度小診斷",
+  "domain": "English",
+  "minutes": 15,
+  "steps": [
+   "錄一段 2 分鐘自我介紹",
+   "聽回放，寫下 3 個卡住或想不到的字"
+  ],
+  "done": [
+   "有錄音檔",
+   "列出 3 個弱點"
+  ],
+  "deliverable": "06_Knowledge/English_Baseline.md",
+  "agent": "03_Areas/03_Language_Culture/English/AGENTS.md",
+  "budget_min": 30
+ },
+ {
+  "key": "medium|TSK-001",
+  "effort": "medium",
+  "order": 1,
+  "task_id": "TSK-001",
+  "title": "英文程度小診斷",
+  "domain": "English",
+  "minutes": 30,
+  "steps": [
+   "錄一段 2 分鐘自我介紹",
+   "讀一篇 300 字工作文章並計時",
+   "聽回放與重讀，寫下弱點"
+  ],
+  "done": [
+   "有錄音與閱讀時間",
+   "列出聽說讀各 1 個弱點"
+  ],
+  "deliverable": "06_Knowledge/English_Baseline.md",
+  "agent": "03_Areas/03_Language_Culture/English/AGENTS.md",
+  "budget_min": 60
+ },
+ {
+  "key": "high|TSK-001",
+  "effort": "high",
+  "order": 1,
+  "task_id": "TSK-001",
+  "title": "英文程度小診斷",
+  "domain": "English",
+  "minutes": 45,
+  "steps": [
+   "錄 2 分鐘自我介紹與 2 分鐘回答追問",
+   "讀一篇 300 字工作文章並計時、答 3 題理解題",
+   "寫 5 句工作 Email",
+   "整理弱點與優先順序"
+  ],
+  "done": [
+   "四項技能各有一筆證據",
+   "弱點依優先排序"
+  ],
+  "deliverable": "06_Knowledge/English_Baseline.md",
+  "agent": "03_Areas/03_Language_Culture/English/AGENTS.md",
+  "budget_min": 120
+ },
+ {
+  "key": "high|TSK-002",
+  "effort": "high",
+  "order": 2,
+  "task_id": "TSK-002",
+  "title": "建立跑步基準",
+  "domain": "Physical_Performance",
+  "minutes": 50,
+  "steps": [
+   "輕鬆跑 30 分鐘",
+   "記錄距離、配速、心率",
+   "寫下過去一個月的運動頻率"
+  ],
+  "done": [
+   "基準紀錄完成",
+   "運動頻率寫入 Running_Baseline.md"
+  ],
+  "deliverable": "06_Knowledge/Running_Baseline.md",
+  "agent": "03_Areas/06_Lifestyle_Development/Physical_Performance/AGENTS.md",
+  "budget_min": 120
+ },
+ {
+  "key": "mad max|TSK-001",
+  "effort": "mad max",
+  "order": 1,
+  "task_id": "TSK-001",
+  "title": "英文程度小診斷",
+  "domain": "English",
+  "minutes": 60,
+  "steps": [
+   "完成 high 的全部步驟",
+   "請 agent 依證據給 L1–L5 初評",
+   "訂出第一個月的練習重點"
+  ],
+  "done": [
+   "有初評與證據",
+   "第一個月練習重點寫入 English_Baseline.md"
+  ],
+  "deliverable": "06_Knowledge/English_Baseline.md",
+  "agent": "03_Areas/03_Language_Culture/English/AGENTS.md",
+  "budget_min": 180
+ },
+ {
+  "key": "mad max|TSK-002",
+  "effort": "mad max",
+  "order": 2,
+  "task_id": "TSK-002",
+  "title": "建立跑步基準",
+  "domain": "Physical_Performance",
+  "minutes": 60,
+  "steps": [
+   "完成 high 的全部步驟",
+   "請 agent 依基準提出 4 週漸進計畫（不突然加量）"
+  ],
+  "done": [
+   "基準紀錄完成",
+   "4 週計畫草稿，標示為待確認"
+  ],
+  "deliverable": "06_Knowledge/Running_Baseline.md",
+  "agent": "03_Areas/06_Lifestyle_Development/Physical_Performance/AGENTS.md",
+  "budget_min": 180
+ }
+]

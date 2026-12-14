@@ -1,0 +1,32 @@
+[
+ {
+  "north_star_id": "NS-01",
+  "title": "Global Communication",
+  "status": "Approved",
+  "criteria": "能不依賴逐字稿，用英文主持或參與一場 30 分鐘的工作會議。",
+  "criteria_count": 1,
+  "goals_total": 1,
+  "goals_approved": 1,
+  "goals_completed": 0
+ },
+ {
+  "north_star_id": "NS-02",
+  "title": "Healthy Body",
+  "status": "Approved",
+  "criteria": "在無傷病的前提下完成一場半程馬拉松（21.1 km）。",
+  "criteria_count": 1,
+  "goals_total": 1,
+  "goals_approved": 1,
+  "goals_completed": 0
+ },
+ {
+  "north_star_id": "NS-03",
+  "title": "Build and Ship",
+  "status": "Proposed",
+  "criteria": "上線一個小型產品，取得至少 10 位非親友的真實使用者並完成核心流程。",
+  "criteria_count": 1,
+  "goals_total": 1,
+  "goals_approved": 0,
+  "goals_completed": 0
+ }
+]

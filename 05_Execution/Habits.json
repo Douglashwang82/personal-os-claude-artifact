@@ -1,0 +1,86 @@
+[
+  {
+    "habit_id": "HAB-001",
+    "title": "英文影子跟讀",
+    "goal_id": "G-2027-001",
+    "area_id": "AR-001",
+    "status": "Active",
+    "recommended": true,
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "minutes": 15,
+    "minimum_minutes": 5,
+    "quantity": 1,
+    "unit": "段",
+    "content": "英文 agent 每天給一段 1 分鐘的工作對話，先聽再跟讀三遍，最後錄一次自己的版本",
+    "difficulty": {
+      "levels": [
+        "慢速",
+        "正常語速",
+        "會議語速"
+      ],
+      "current": "慢速",
+      "rule": "連續 3 次能不看稿跟上 80% 就升一級；跟不上一半就降一級"
+    }
+  },
+  {
+    "habit_id": "HAB-002",
+    "title": "輕鬆跑",
+    "goal_id": "G-2027-002",
+    "area_id": "AR-002",
+    "status": "Active",
+    "recommended": true,
+    "days": [
+      2,
+      4,
+      6
+    ],
+    "minutes": 30,
+    "minimum_minutes": 10,
+    "quantity": 3,
+    "unit": "km",
+    "content": "用能說話的速度跑；記下距離和感受，不適就停",
+    "difficulty": {
+      "levels": [
+        "3 km",
+        "5 km",
+        "8 km",
+        "10 km"
+      ],
+      "current": "3 km",
+      "rule": "連續 2 週完成且無不適才加一級；有疼痛就降一級"
+    }
+  },
+  {
+    "habit_id": "HAB-003",
+    "title": "產品筆記",
+    "goal_id": "G-2027-003",
+    "area_id": "AR-003",
+    "status": "Proposed",
+    "recommended": false,
+    "days": [
+      1,
+      3,
+      5
+    ],
+    "minutes": 10,
+    "minimum_minutes": 5,
+    "quantity": 1,
+    "unit": "則",
+    "content": "產品 agent 每天出一個問題（使用者、流程或定價），寫下 3–5 句回答",
+    "difficulty": {
+      "levels": [
+        "描述",
+        "比較",
+        "決策"
+      ],
+      "current": "描述",
+      "rule": "連續 3 次回答有具體證據就升一級"
+    }
+  }
+]
